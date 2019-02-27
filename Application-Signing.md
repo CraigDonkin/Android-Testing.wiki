@@ -37,5 +37,9 @@ You must use zipalign before signing the application with apksigner and after si
 
 `zipalign -f -v 4 app.apk outapp.apk `
 
+# Which signing scheme has been used?
 
+Use apksigner to verify if an app has been signed and by which scheme:
+
+`apksinger verify --verbose app.apk`
 
