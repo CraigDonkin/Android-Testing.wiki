@@ -43,6 +43,10 @@ The output would be like:
 
 `run app.provider.delete content://com.your.app.contentProvider/key --selection `
 
+### Projection vs Selection
+
+* Projection - Columns
+* Selection - Rows 
 
 ## Directory Traversal Weakneses
 
