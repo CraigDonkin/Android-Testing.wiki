@@ -35,3 +35,6 @@ dd if=mybackup.ab bs=24 skip=1 | openssl zlib -d > mybackup.tar
 tar xvf mybackup.tar 
 ```
 
+## Restoring a backup
+
+`adb restore mybackup.ab`
