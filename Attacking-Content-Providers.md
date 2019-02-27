@@ -36,9 +36,13 @@ adb shell content query -uri content://foo/bar
 
 # Query with Drozer
 `run app.provider.query content://com.your.app.contentProvider/key --vertical`
+
 `run app.provider.insert content://com.your.app.contentProvider/key --string`
+
 `run app.provider.update content://com.your.app.contentProvider/key --selection`
+
 `run app.provider.delete content://com.your.app.contentProvider/key --selection `
+
 
 ## Directory Traversal Weakneses
 
