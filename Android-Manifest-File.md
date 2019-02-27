@@ -31,15 +31,5 @@ https://developer.android.com/guide/topics/manifest/manifest-intro
 
 `run app.package.manifest com.app.name `
 
-# Important AndroidManifest.xml Items
-
-## `<uses-permission />`
-
-- Requests a permission that the application must be granted in order for it to operate. 
-- Before API 23 all permissions are granted at install time 
-- After API 23 the user must approve permission requests at execution
-
-`<uses-permission android:name="string" />`
-
 
 
