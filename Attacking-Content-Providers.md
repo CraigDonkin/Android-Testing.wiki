@@ -32,7 +32,7 @@ The output would be like:
 
 # Query with ADB 
 
-adb shell content query -uri content://foo/bar 
+`adb shell content query -uri content://foo/bar `
 
 # Query with Drozer
 `run app.provider.query content://com.your.app.contentProvider/key --vertical`
