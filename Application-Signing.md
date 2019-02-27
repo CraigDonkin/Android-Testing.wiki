@@ -35,7 +35,7 @@ https://developer.android.com/studio/command-line/zipalign
 zipaligner within the build-tools directory of the Android SDK optimises APK files.
 You must use zipalign before signing the application with apksigner and after signing with jarsigner 
 
-zipalign -f -v 4 app.apk outapp.apk 
+`zipalign -f -v 4 app.apk outapp.apk `
 
 
 
