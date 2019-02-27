@@ -1,5 +1,7 @@
 # Enumeration
 
+test
+
 ## AndroidManifest.xml
 
 - Review the androidmanifest.xml for activites
