@@ -11,7 +11,17 @@
 
 https://ibotpeaches.github.io/Apktool
 
+Decode an APK:
+
 `apktool d -f app.apk`
+
+Build an APK:
+
+`apktool b app.jar.out `
+
+Make debuggable : 
+
+`-d` or` --debug` when rebuilding will add `debuggable="true"` to the manifest file 
 
 Once apktool has been run you can view the contents of resources such as AndroidManifest.xml etc 
 
