@@ -1,0 +1,1 @@
+adb shell dumpsys package my.package
